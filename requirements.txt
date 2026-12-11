@@ -1,0 +1,7 @@
+torch>=2.5,<3
+torchvision>=0.20,<1
+numpy>=1.26,<3
+h5py>=3.10,<4
+lpips==0.1.4
+torchmetrics>=1.6,<2
+tqdm>=4.66,<5
